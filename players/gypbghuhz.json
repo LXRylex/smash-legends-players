@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "saved_at": "2026-10-01T22:43:45.612Z",
+  "saved_at": "2026-12-09T10:10:22.810Z",
   "source": {
     "upstream": "https://ewy35wnciyp7vdwrsknczl5p7a0njcji.lambda-url.us-east-1.on.aws/api/v1/profile/user",
     "cache": "",
@@ -8,15 +8,15 @@
   },
   "player": {
     "user_uid": "gypbghuhz",
-    "name": "Alephan82",
-    "level": 45,
-    "trophy": 6631,
-    "highestTrophy": 6631,
+    "name": "Jamos",
+    "level": 47,
+    "trophy": 6822,
+    "highestTrophy": 6822,
     "fame": 0,
-    "iconId": 400001,
-    "frameId": 1000003,
+    "iconId": 410601,
+    "frameId": 0,
     "clan_name": "BR1CK3D",
-    "updatedAt": "2026-10-01T22:42:01.000Z"
+    "updatedAt": "2026-12-09T10:07:26.000Z"
   },
   "rankDetails": [
     {
@@ -32,6 +32,34 @@
       "remainPlacement": 0,
       "totalPlacement": 6,
       "gameCount": 7
+    },
+    {
+      "user_uid": "gypbghuhz",
+      "seasonId": 57,
+      "modeId": 99,
+      "rankPoint": 394,
+      "maxRankPoint": 510,
+      "tier": "SILVER_3",
+      "tierScore": 94,
+      "maxTier": "SILVER_1",
+      "maxTierScore": 10,
+      "remainPlacement": 0,
+      "totalPlacement": 6,
+      "gameCount": 14
+    },
+    {
+      "user_uid": "gypbghuhz",
+      "seasonId": 58,
+      "modeId": 99,
+      "rankPoint": 0,
+      "maxRankPoint": 0,
+      "tier": "UNRANKED",
+      "tierScore": 0,
+      "maxTier": "UNRANKED",
+      "maxTierScore": 0,
+      "remainPlacement": 6,
+      "totalPlacement": 6,
+      "gameCount": 0
     }
   ],
   "statsAll": {
@@ -83,6 +111,70 @@
         "play": 3,
         "win": 1,
         "mvp": 0
+      },
+      {
+        "seasonId": 57,
+        "modeId": 4,
+        "characterId": 106,
+        "play": 9,
+        "win": 4,
+        "mvp": 5
+      },
+      {
+        "seasonId": 57,
+        "modeId": 4,
+        "characterId": 114,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 57,
+        "modeId": 4,
+        "characterId": 115,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 57,
+        "modeId": 4,
+        "characterId": 137,
+        "play": 3,
+        "win": 0,
+        "mvp": 2
+      },
+      {
+        "seasonId": 57,
+        "modeId": 99,
+        "characterId": 106,
+        "play": 9,
+        "win": 4,
+        "mvp": 5
+      },
+      {
+        "seasonId": 57,
+        "modeId": 99,
+        "characterId": 114,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 57,
+        "modeId": 99,
+        "characterId": 115,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 57,
+        "modeId": 99,
+        "characterId": 137,
+        "play": 3,
+        "win": 0,
+        "mvp": 2
       }
     ],
     "mode": [
@@ -152,10 +244,10 @@
       {
         "modeId": 4,
         "characterId": 106,
-        "play": 84,
-        "win": 71,
-        "mvp": 76,
-        "kill": 375,
+        "play": 85,
+        "win": 72,
+        "mvp": 77,
+        "kill": 383,
         "death": 79
       },
       {
@@ -179,11 +271,20 @@
       {
         "modeId": 4,
         "characterId": 115,
-        "play": 38,
-        "win": 36,
-        "mvp": 31,
-        "kill": 193,
-        "death": 12
+        "play": 40,
+        "win": 37,
+        "mvp": 33,
+        "kill": 211,
+        "death": 19
+      },
+      {
+        "modeId": 4,
+        "characterId": 116,
+        "play": 4,
+        "win": 4,
+        "mvp": 3,
+        "kill": 17,
+        "death": 1
       },
       {
         "modeId": 4,
@@ -215,11 +316,11 @@
       {
         "modeId": 4,
         "characterId": 124,
-        "play": 10,
-        "win": 10,
+        "play": 12,
+        "win": 12,
         "mvp": 6,
-        "kill": 52,
-        "death": 8
+        "kill": 58,
+        "death": 10
       },
       {
         "modeId": 4,
@@ -314,11 +415,11 @@
       {
         "modeId": 15,
         "characterId": 115,
-        "play": 7,
+        "play": 9,
         "win": 7,
-        "mvp": 5,
-        "kill": 26,
-        "death": 4
+        "mvp": 7,
+        "kill": 31,
+        "death": 10
       },
       {
         "modeId": 15,
@@ -350,11 +451,11 @@
       {
         "modeId": 15,
         "characterId": 137,
-        "play": 9,
-        "win": 8,
-        "mvp": 7,
-        "kill": 38,
-        "death": 6
+        "play": 14,
+        "win": 11,
+        "mvp": 10,
+        "kill": 56,
+        "death": 16
       },
       {
         "modeId": 18,
@@ -373,6 +474,15 @@
         "mvp": 10,
         "kill": 12,
         "death": 3
+      },
+      {
+        "modeId": 18,
+        "characterId": 116,
+        "play": 1,
+        "win": 1,
+        "mvp": 1,
+        "kill": 3,
+        "death": 0
       },
       {
         "modeId": 18,
@@ -400,6 +510,15 @@
         "mvp": 1,
         "kill": 2,
         "death": 0
+      },
+      {
+        "modeId": 18,
+        "characterId": 137,
+        "play": 1,
+        "win": 0,
+        "mvp": 1,
+        "kill": 0,
+        "death": 2
       }
     ]
   },
@@ -408,6 +527,11 @@
       "name": "Alephan82",
       "first_seen_at": "2026-10-01T22:20:19.607Z",
       "last_seen_at": "2026-10-01T22:43:45.612Z"
+    },
+    {
+      "name": "Jamos",
+      "first_seen_at": "2026-12-09T10:10:22.810Z",
+      "last_seen_at": "2026-12-09T10:10:22.810Z"
     }
   ]
 }
