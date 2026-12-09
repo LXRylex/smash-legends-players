@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "saved_at": "2026-10-01T14:46:00.235Z",
+  "saved_at": "2026-12-09T12:43:01.880Z",
   "source": {
     "upstream": "https://ewy35wnciyp7vdwrsknczl5p7a0njcji.lambda-url.us-east-1.on.aws/api/v1/profile/user",
     "cache": "",
@@ -14,9 +14,9 @@
     "highestTrophy": 37644,
     "fame": 0,
     "iconId": 404026,
-    "frameId": 1000052,
+    "frameId": 0,
     "clan_name": "KingsメAcademy4",
-    "updatedAt": "2026-09-25T19:26:24.000Z"
+    "updatedAt": "2026-11-03T05:43:30.767Z"
   },
   "rankDetails": [
     {
@@ -270,6 +270,20 @@
       "remainPlacement": 0,
       "totalPlacement": 6,
       "gameCount": 47
+    },
+    {
+      "user_uid": "0imy916cj",
+      "seasonId": 57,
+      "modeId": 99,
+      "rankPoint": 0,
+      "maxRankPoint": 0,
+      "tier": "UNRANKED",
+      "tierScore": 0,
+      "maxTier": "UNRANKED",
+      "maxTierScore": 0,
+      "remainPlacement": 6,
+      "totalPlacement": 6,
+      "gameCount": 0
     }
   ],
   "statsAll": {
@@ -5270,7 +5284,7 @@
     {
       "name": "Lovechan",
       "first_seen_at": "2026-07-23T18:03:08.135Z",
-      "last_seen_at": "2026-10-01T14:46:00.235Z"
+      "last_seen_at": "2026-12-09T12:43:01.880Z"
     }
   ]
 }
