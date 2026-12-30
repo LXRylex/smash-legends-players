@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "saved_at": "2026-12-30T03:10:13.547Z",
+  "saved_at": "2026-12-30T18:32:34.179Z",
   "source": {
     "upstream": "https://ewy35wnciyp7vdwrsknczl5p7a0njcji.lambda-url.us-east-1.on.aws/api/v1/profile/user",
     "cache": "",
@@ -10,13 +10,13 @@
     "user_uid": "2y6v1ko05",
     "name": "파문전사",
     "level": 187,
-    "trophy": 35791,
+    "trophy": 35798,
     "highestTrophy": 35824,
     "fame": 22990,
     "iconId": 400152,
     "frameId": 1000092,
     "clan_name": "SoulOfSeoul",
-    "updatedAt": "2026-12-30T03:05:55.000Z"
+    "updatedAt": "2026-12-30T04:02:13.000Z"
   },
   "rankDetails": [
     {
@@ -2113,11 +2113,11 @@
       {
         "modeId": 3,
         "characterId": 120,
-        "play": 52,
-        "win": 28,
-        "mvp": 28,
-        "kill": 113,
-        "death": 99
+        "play": 53,
+        "win": 29,
+        "mvp": 29,
+        "kill": 116,
+        "death": 101
       },
       {
         "modeId": 3,
@@ -2176,11 +2176,11 @@
       {
         "modeId": 3,
         "characterId": 127,
-        "play": 128,
+        "play": 129,
         "win": 89,
         "mvp": 89,
-        "kill": 305,
-        "death": 196
+        "kill": 307,
+        "death": 199
       },
       {
         "modeId": 3,
@@ -2527,11 +2527,11 @@
       {
         "modeId": 4,
         "characterId": 120,
-        "play": 4,
-        "win": 3,
+        "play": 5,
+        "win": 4,
         "mvp": 4,
-        "kill": 17,
-        "death": 5
+        "kill": 21,
+        "death": 7
       },
       {
         "modeId": 4,
@@ -2572,11 +2572,11 @@
       {
         "modeId": 4,
         "characterId": 125,
-        "play": 55,
+        "play": 56,
         "win": 34,
-        "mvp": 37,
-        "kill": 285,
-        "death": 81
+        "mvp": 38,
+        "kill": 293,
+        "death": 85
       },
       {
         "modeId": 4,
@@ -2590,11 +2590,11 @@
       {
         "modeId": 4,
         "characterId": 127,
-        "play": 11,
-        "win": 10,
-        "mvp": 3,
-        "kill": 31,
-        "death": 13
+        "play": 15,
+        "win": 13,
+        "mvp": 6,
+        "kill": 51,
+        "death": 20
       },
       {
         "modeId": 4,
@@ -2734,11 +2734,11 @@
       {
         "modeId": 4,
         "characterId": 147,
-        "play": 117,
+        "play": 118,
         "win": 70,
-        "mvp": 83,
-        "kill": 591,
-        "death": 246
+        "mvp": 84,
+        "kill": 593,
+        "death": 247
       },
       {
         "modeId": 8,
@@ -3472,11 +3472,11 @@
       {
         "modeId": 18,
         "characterId": 139,
-        "play": 8,
+        "play": 9,
         "win": 7,
         "mvp": 7,
-        "kill": 44,
-        "death": 10
+        "kill": 49,
+        "death": 15
       },
       {
         "modeId": 18,
@@ -3682,7 +3682,7 @@
     {
       "name": "파문전사",
       "first_seen_at": "2026-12-30T03:07:16.763Z",
-      "last_seen_at": "2026-12-30T03:10:13.547Z"
+      "last_seen_at": "2026-12-30T18:32:34.179Z"
     }
   ]
 }
