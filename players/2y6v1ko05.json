@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "saved_at": "2026-12-30T03:09:43.342Z",
+  "saved_at": "2026-12-30T03:09:48.044Z",
   "source": {
     "upstream": "https://ewy35wnciyp7vdwrsknczl5p7a0njcji.lambda-url.us-east-1.on.aws/api/v1/profile/user",
     "cache": "",
@@ -3682,7 +3682,7 @@
     {
       "name": "파문전사",
       "first_seen_at": "2026-12-30T03:07:16.763Z",
-      "last_seen_at": "2026-12-30T03:09:43.342Z"
+      "last_seen_at": "2026-12-30T03:09:48.044Z"
     }
   ]
 }
