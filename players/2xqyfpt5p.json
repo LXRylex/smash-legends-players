@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "saved_at": "2026-07-19T10:07:15.899Z",
+  "schema_version": 2,
+  "saved_at": "2026-12-30T00:37:36.284Z",
   "source": {
     "upstream": "https://ewy35wnciyp7vdwrsknczl5p7a0njcji.lambda-url.us-east-1.on.aws/api/v1/profile/user",
     "cache": "",
@@ -10,13 +10,13 @@
     "user_uid": "2xqyfpt5p",
     "name": "이봉칠",
     "level": 324,
-    "trophy": 44620,
-    "highestTrophy": 44636,
-    "fame": 30200,
+    "trophy": 44644,
+    "highestTrophy": 44652,
+    "fame": 30300,
     "iconId": 404045,
     "frameId": 1000001,
     "clan_name": "BBqING",
-    "updatedAt": "2026-06-07T12:33:34.000Z"
+    "updatedAt": "2026-12-29T16:14:08.000Z"
   },
   "rankDetails": [
     {
@@ -606,6 +606,34 @@
       "remainPlacement": 6,
       "totalPlacement": 6,
       "gameCount": 0
+    },
+    {
+      "user_uid": "2xqyfpt5p",
+      "seasonId": 59,
+      "modeId": 99,
+      "rankPoint": 573,
+      "maxRankPoint": 642,
+      "tier": "SILVER_1",
+      "tierScore": 73,
+      "maxTier": "GOLD_3",
+      "maxTierScore": 42,
+      "remainPlacement": 0,
+      "totalPlacement": 6,
+      "gameCount": 18
+    },
+    {
+      "user_uid": "2xqyfpt5p",
+      "seasonId": 60,
+      "modeId": 99,
+      "rankPoint": 666,
+      "maxRankPoint": 714,
+      "tier": "GOLD_3",
+      "tierScore": 66,
+      "maxTier": "GOLD_2",
+      "maxTierScore": 14,
+      "remainPlacement": 0,
+      "totalPlacement": 6,
+      "gameCount": 17
     }
   ],
   "statsAll": {
@@ -6417,6 +6445,454 @@
         "play": 2,
         "win": 1,
         "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 102,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 104,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 105,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 108,
+        "play": 3,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 109,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 111,
+        "play": 2,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 114,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 118,
+        "play": 2,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 120,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 122,
+        "play": 1,
+        "win": 1,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 124,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 139,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 145,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 4,
+        "characterId": 147,
+        "play": 1,
+        "win": 1,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 102,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 104,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 105,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 108,
+        "play": 3,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 109,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 111,
+        "play": 2,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 114,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 118,
+        "play": 2,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 120,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 122,
+        "play": 1,
+        "win": 1,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 124,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 139,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 145,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 59,
+        "modeId": 99,
+        "characterId": 147,
+        "play": 1,
+        "win": 1,
+        "mvp": 1
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 104,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 105,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 108,
+        "play": 3,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 109,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 110,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 113,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 115,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 118,
+        "play": 2,
+        "win": 0,
+        "mvp": 2
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 120,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 122,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 124,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 128,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 142,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 4,
+        "characterId": 147,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 104,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 105,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 108,
+        "play": 3,
+        "win": 2,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 109,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 110,
+        "play": 1,
+        "win": 0,
+        "mvp": 1
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 113,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 115,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 118,
+        "play": 2,
+        "win": 0,
+        "mvp": 2
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 120,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 122,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 124,
+        "play": 1,
+        "win": 0,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 128,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 142,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
+      },
+      {
+        "seasonId": 60,
+        "modeId": 99,
+        "characterId": 147,
+        "play": 1,
+        "win": 1,
+        "mvp": 0
       }
     ],
     "mode": [
@@ -6639,11 +7115,11 @@
       {
         "modeId": 3,
         "characterId": 104,
-        "play": 334,
-        "win": 274,
-        "mvp": 274,
-        "kill": 880,
-        "death": 374
+        "play": 340,
+        "win": 277,
+        "mvp": 277,
+        "kill": 891,
+        "death": 387
       },
       {
         "modeId": 3,
@@ -6666,11 +7142,11 @@
       {
         "modeId": 3,
         "characterId": 108,
-        "play": 252,
-        "win": 197,
-        "mvp": 66,
-        "kill": 645,
-        "death": 307
+        "play": 255,
+        "win": 199,
+        "mvp": 68,
+        "kill": 653,
+        "death": 311
       },
       {
         "modeId": 3,
@@ -7125,10 +7601,10 @@
       {
         "modeId": 4,
         "characterId": 120,
-        "play": 427,
-        "win": 313,
-        "mvp": 227,
-        "kill": 1404,
+        "play": 428,
+        "win": 314,
+        "mvp": 228,
+        "kill": 1407,
         "death": 790
       },
       {
@@ -8203,5 +8679,12 @@
         "death": 0
       }
     ]
-  }
+  },
+  "name_history": [
+    {
+      "name": "이봉칠",
+      "first_seen_at": "2026-07-19T10:07:15.899Z",
+      "last_seen_at": "2026-12-30T00:37:36.284Z"
+    }
+  ]
 }
